@@ -160,7 +160,7 @@
 
 <div align="center">
   <a href="https://readme-typing-svg.herokuapp.com">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Roboto&weight=600&size=22&duration=4200&pause=1800&color=FF2E3A&center=true&vCenter=true&width=960&height=58&lines=The+best+way+to+predict+the+future+is+to+invent+it.+%E2%80%94+Alan+Kay;Programs+must+be+written+for+people+to+read,+and+only+incidentally+for+machines+to+execute.+%E2%80%94+Harold+Abelson;Talk+is+cheap.+Show+me+the+code.+%E2%80%94+Linus+Torvalds;Simplicity+is+the+soul+of+efficiency.+%E2%80%94+Austin+Freeman;Code+is+like+humor.+When+you+have+to+explain+it,+it%27s+bad.+%E2%80%94+Cory+House" alt="Animated Developer Quotes" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Roboto&weight=600&size=20&duration=4200&pause=1800&color=FF2E3A&center=true&vCenter=true&width=1040&height=54&lines=The+best+way+to+predict+the+future+is+to+invent+it.+%E2%80%94+Alan+Kay;Programs+must+be+written+for+people+to+read,+and+only+incidentally+for+machines+to+execute.+%E2%80%94+Harold+Abelson;Talk+is+cheap.+Show+me+the+code.+%E2%80%94+Linus+Torvalds;Simplicity+is+the+soul+of+efficiency.+%E2%80%94+Austin+Freeman;Code+is+like+humor.+When+you+have+to+explain+it,+it%27s+bad.+%E2%80%94+Cory+House" alt="Animated Developer Quotes" />
   </a>
 </div>
 
