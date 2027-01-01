@@ -1,214 +1,203 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:3CB371,100:0B3D2E&text=Soumik%20Chatterjee&fontSize=50&fontColor=ffffff&animation=fadeIn"/>
+<!-- ANIMATED TOP WAVE + HANGING SPIDER-MAN -->
+<p align="center">
+  <img width="100%" src="assets/spider-wave-top.gif" alt="Soumik Chatterjee — Spider-Man: The Digital Web" /><br/>
+  <img width="330" src="assets/spider-man-hanging.gif" alt="Spider-Man Hanging Upside Down on Web" />
+</p>
 
-<h1>👋 Hi, I'm Soumik Chatterjee</h1>
+<!-- ANIMATED SPIDER EMBLEM + IDENTITY -->
+<img width="128" src="assets/spider-logo.gif" alt="Animated Cyber Spider Emblem" />
 
-### 🚀 AI Developer • Full Stack Developer • B.Tech AIML Student
+# Soumik Chatterjee
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=3CB371&center=true&vCenter=true&width=850&lines=Artificial+Intelligence+Enthusiast;Building+Better+Solutions+with+AI;Exploring+Deep+Learning;Full+Stack+Developer;Healthcare+AI+Innovator;Building+BoneTalk+to+Empower+Communication"/>
+### AI Developer &nbsp;|&nbsp; Full Stack Developer &nbsp;|&nbsp; B.Tech AIML Student
 
-<br>
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=640&lines=Artificial+Intelligence+Enthusiast;Building+Better+Solutions+with+AI;Exploring+Deep+Learning;Full+Stack+Developer;Healthcare+AI+Innovator;Building+BoneTalk+to+Empower+Communication" alt="Animated Typing Intro" />
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=soumik7484-art&label=Profile%20Views&color=3CB371&style=for-the-badge"/>
+<br/>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=soumik7484-art&label=PROFILE%20VIEWS&color=e62429&style=for-the-badge" alt="Profile Views Counter" />
+  &nbsp;
+  <img height="28" src="assets/badge-hackathon.gif" alt="1x Hackathon Winner" />
+</p>
 
 </div>
 
----
-
 <p align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="180" alt="GitHub Octocat Waving">
+  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
 </p>
 
----
+<!-- ABOUT ME CINEMATIC PANEL -->
+<p align="center">
+  <img width="100%" src="assets/about-panel.gif" alt="About Me — B.Tech AI & ML, Narula Institute of Technology, Building BoneTalk, Learning ML/DL/MERN/CV/Embedded AI & IoT, Healthcare AI & Hackathons" />
+</p>
 
-# 💫 About Me
+<!-- NYC ROOFTOP SENTINEL SCENE -->
+<p align="center">
+  <img width="100%" src="assets/peter-parker-scene.gif" alt="Original Midnight NYC Rooftop Vigilante Scene" />
+</p>
 
-- 🎓 **B.Tech in Artificial Intelligence & Machine Learning**
-- 🏫 **Narula Institute of Technology**
-- 🦴 **Currently Building:** BoneTalk
-- 🌱 **Learning:** Machine Learning, Deep Learning, MERN Stack, Computer Vision, Embedded AI & IoT
-- 💡 Passionate about building AI-powered solutions for healthcare and accessibility.
-- 🚀 Actively participating in hackathons and building impactful real-world projects.
-
----
-## 🌐 Connect With Me
+<!-- SPIDEY TRACKER RADAR — KOLKATA -->
+<h2 align="center">SPIDEY TRACKER — KOLKATA</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/soumik-chatterjee-810aa1386">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+  <img width="100%" src="assets/spidey-tracker-kolkata.gif" alt="Animated Spidey Tracker Radar Map of Kolkata, West Bengal (Hooghly River, Howrah Bridge, Salt Lake, New Town)" />
+</p>
 
+<p align="center">
+  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
+</p>
+
+<!-- CONNECT WITH ME -->
+<h2 align="center">CONNECT WITH ME</h2>
+
+<p align="center">
   <a href="https://github.com/soumik7484-art">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img width="190" src="assets/btn-github.gif" alt="GitHub" />
   </a>
-
+  &nbsp;
+  <a href="https://www.linkedin.com/in/soumik-chatterjee-810aa1386">
+    <img width="190" src="assets/btn-linkedin.gif" alt="LinkedIn" />
+  </a>
+  &nbsp;
   <a href="https://www.instagram.com/imsoumik8">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img width="190" src="assets/btn-instagram.gif" alt="Instagram" />
   </a>
-
+  &nbsp;
   <a href="mailto:soumik7484@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img width="190" src="assets/btn-email.gif" alt="Email" />
   </a>
 </p>
 
----
+<p align="center">
+  <a href="mailto:soumik7484@gmail.com"><code>soumik7484@gmail.com</code></a> &nbsp;•&nbsp;
+  <a href="https://github.com/soumik7484-art"><code>github.com/soumik7484-art</code></a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/soumik-chatterjee-810aa1386"><code>linkedin/soumik-chatterjee</code></a> &nbsp;•&nbsp;
+  <a href="https://www.instagram.com/imsoumik8"><code>@imsoumik8</code></a>
+</p>
 
-## 📫 Reach Me
+<p align="center">
+  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
+</p>
 
-- 📧 **Email:** **soumik7484@gmail.com**
-- 💼 **LinkedIn:** https://www.linkedin.com/in/soumik-chatterjee-810aa1386
-- 📷 **Instagram:** https://www.instagram.com/imsoumik8
-- 💻 **GitHub:** https://github.com/soumik7484-art
+<!-- FEATURED PROJECT: BONETALK -->
+<p align="center">
+  <img width="100%" src="assets/bonetalk-animation.gif" alt="BoneTalk — AI-powered wearable EMG muscle-to-speech communication system" />
+</p>
 
----
+<p align="center">
+  <sub><i>BoneTalk converts EMG muscle activity into meaningful words and sentences to support natural, independent communication. Waveform above is an illustrative visualization only.</i></sub>
+</p>
 
-# 🦴 Featured Project
+<!-- OTHER PROJECTS -->
+<h2 align="center">OTHER PROJECTS</h2>
+
+<p align="center">
+  <img width="31%" src="assets/card-mediai.gif" alt="MediAI — AI-powered healthcare assistant with prescription OCR, medical report analysis and chatbot" />
+  &nbsp;
+  <img width="31%" src="assets/card-prescription.gif" alt="Prescription Reader — Extracts medicine names and dosage from handwritten prescriptions" />
+  &nbsp;
+  <img width="31%" src="assets/card-report.gif" alt="Medical Report Analyzer — Summarizes medical reports into understandable insights" />
+</p>
+
+<p align="center">
+  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
+</p>
+
+<!-- TECH STACK -->
+<h2 align="center">TECH STACK</h2>
 
 <div align="center">
 
-## BoneTalk
+#### Programming Languages
+<img src="https://skillicons.dev/icons?i=python,c,javascript&theme=dark" alt="Python, C, JavaScript" />
 
-### *Giving a Voice Through AI & Muscle Signals*
+#### Frontend Development
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" alt="HTML, CSS, React, Tailwind" />
+
+#### Backend Development
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark" alt="Node.js, Express, Flask" />
+
+#### Database
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB, MySQL" />
+
+#### AI / Machine Learning
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark" alt="TensorFlow, OpenCV" />
+
+#### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code, Figma" />
 
 </div>
 
-> **BoneTalk** is an AI-powered wearable communication system that detects **EMG (muscle) activity** and converts it into meaningful words and sentences, helping mute individuals communicate naturally and independently.
+<p align="center">
+  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
+</p>
 
-### ✨ Key Features
-
-- 🧠 AI-powered EMG signal interpretation
-- 💬 Muscle-to-Speech conversion
-- ♿ Accessibility-focused communication
-- ❤️ Built to improve lives through technology
-
----
-
-# 🚀 Other Projects
-
-### 🏥 MediAI
-AI-powered healthcare assistant with prescription OCR, medical report analysis and chatbot.
-
-### 📄 Prescription Reader
-Extracts medicine names and dosage from handwritten prescriptions.
-
-### 🩻 Medical Report Analyzer
-Summarizes medical reports into easy-to-understand insights.
-
----
-
-# 💻 Tech Stack
+<!-- GITHUB STATISTICS -->
+<h2 align="center">GITHUB STATISTICS</h2>
 
 <div align="center">
 
-## 💻 Most Used Languages
+<p align="center">
+  <img src="assets/github-stats-spider.svg" alt="GitHub Statistics (with Spider-Man Rank Emblem)" />
+  &nbsp;
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=soumik7484-art&layout=compact&bg_color=0a0d14&title_color=ff2e3a&text_color=e6edf3&border_color=00a8ff" alt="Most Used Languages" />
+</p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=soumik7484-art&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 👨‍💻 Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,javascript"/>
-</p>
-
----
-
-## 🎨 Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind"/>
-</p>
-
----
-
-## ⚙️ Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask"/>
-</p>
-
----
-
-## 🗄️ Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
----
-
-## 🤖 AI / Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv"/>
-</p>
-
----
-
-## 🛠️ Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma"/>
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=soumik7484-art&background=0a0d14&ring=e62429&fire=00a8ff&currStreakNum=ffffff&sideNums=e6edf3&currStreakLabel=ff2e3a&sideLabels=00a8ff&dates=9ca3af&border=e62429" alt="GitHub Streak" />
 </p>
 
 </div>
 
----
-## 📊 GitHub Statistics
-
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=soumik7484-art&show_icons=true&theme=tokyonight&rank_icon=github" />
-</p>
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=soumik7484-art&theme=tokyonight&hide_border=true" />
+  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
 </p>
 
----
----
-
-
----
-
-## 📈 Contribution Graph
+<!-- CONTRIBUTION GRAPH & 3D GRAPH -->
+<h2 align="center">CONTRIBUTION MATRIX</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph-two.vercel.app/graph?username=soumik7484-art&theme=tokyo-night&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph-two.vercel.app/graph?username=soumik7484-art&bg_color=0a0d14&color=e6edf3&line=e62429&point=00a8ff&area=true&area_color=00a8ff&hide_border=false&border_color=e62429" alt="Contribution Graph" />
 </p>
 
 <p align="center">
-  <img src="profile-3d-contrib/profile-night-view.svg" alt="Soumik's 3D Contribution Graph" />
+  <img width="100%" src="profile-3d-contrib/profile-night-view.svg" alt="Soumik's 3D Contribution Graph" />
 </p>
 
----
-## 💬 Dev Quote
+<p align="center">
+  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
+</p>
+
+<!-- ANIMATED DEV QUOTE -->
+<h2 align="center">DEV TRANSMISSION</h2>
 
 <div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Roboto&size=20&duration=4000&pause=2000&color=3CB371&center=true&vCenter=true&width=900&lines=The+best+way+to+predict+the+future+is+to+invent+it.+—+Alan+Kay;Programs+must+be+written+for+people+to+read,+and+only+incidentally+for+machines+to+execute.+—+Harold+Abelson;Talk+is+cheap.+Show+me+the+code.+—+Linus+Torvalds;Simplicity+is+the+soul+of+efficiency.+—+Austin+Freeman;Code+is+like+humor.+When+you+have+to+explain+it,+it's+bad.+—+Cory+House" />
-
+  <a href="https://readme-typing-svg.herokuapp.com">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Roboto&size=19&duration=4200&pause=1800&color=FF2E3A&center=true&vCenter=true&width=860&lines=The+best+way+to+predict+the+future+is+to+invent+it.+%E2%80%94+Alan+Kay;Programs+must+be+written+for+people+to+read,+and+only+incidentally+for+machines+to+execute.+%E2%80%94+Harold+Abelson;Talk+is+cheap.+Show+me+the+code.+%E2%80%94+Linus+Torvalds;Simplicity+is+the+soul+of+efficiency.+%E2%80%94+Austin+Freeman;Code+is+like+humor.+When+you+have+to+explain+it,+it's+bad.+%E2%80%94+Cory+House" alt="Animated Developer Quotes" />
+  </a>
 </div>
 
----
+<p align="center">
+  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
+</p>
 
-## 🐍 Oh No! The Snake Ate All of My Contributions!
+<!-- SPIDER-MAN CONTRIBUTION SNAKE (Phase 2 updates snake.yml palette to red/blue!) -->
+<h2 align="center">CONTRIBUTION GRID SNAKE</h2>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/soumik7484-art/soumik7484-art/blob/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/soumik7484-art/soumik7484-art/blob/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake Animation" src="https://github.com/soumik7484-art/soumik7484-art/blob/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soumik7484-art/soumik7484-art/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/soumik7484-art/soumik7484-art/output/github-contribution-grid-snake.svg" />
+    <img width="100%" alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/soumik7484-art/soumik7484-art/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </p>
 
----
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0B3D2E,100:3CB371&section=footer"/>
-
+<!-- ANIMATED BOTTOM WAVE -->
+<p align="center">
+  <img width="100%" src="assets/spider-wave-bottom.gif" alt="End of Transmission — Thanks for visiting the web" />
+</p>
