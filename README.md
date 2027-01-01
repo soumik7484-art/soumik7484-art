@@ -13,15 +13,15 @@
 <img width="96" src="assets/spider-logo.gif" alt="Animated Cyber Spider Emblem" />
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=640&lines=Artificial+Intelligence+Enthusiast;Building+Better+Solutions+with+AI;Exploring+Deep+Learning;Full+Stack+Developer;Healthcare+AI+Innovator;Building+BoneTalk+to+Empower+Communication" alt="Animated Typing Intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=780&height=58&lines=Artificial+Intelligence+Enthusiast;Building+Better+Solutions+with+AI;Exploring+Deep+Learning;Full+Stack+Developer;Healthcare+AI+Innovator;Building+BoneTalk+to+Empower+Communication" alt="Animated Typing Intro" />
 </a>
 
 <br/>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=soumik7484-art&label=PROFILE%20VIEWS&color=e62429&style=for-the-badge" alt="Profile Views Counter" />
-  &nbsp;
-  <img height="28" src="assets/badge-hackathon.gif" alt="1x Hackathon Winner" />
+  <img height="34" src="https://komarev.com/ghpvc/?username=soumik7484-art&label=PROFILE%20VIEWS&color=e62429&style=for-the-badge" alt="Profile Views Counter" />
+  &nbsp;&nbsp;
+  <img height="34" src="assets/badge-hackathon.gif" alt="1x Hackathon Winner" />
 </p>
 
 </div>
@@ -86,7 +86,7 @@
 </p>
 
 <p align="center">
-  <sub><i>BoneTalk converts EMG muscle activity into meaningful words and sentences to support natural, independent communication. Waveform above is an illustrative visualization only.</i></sub>
+  <i>BoneTalk converts EMG muscle activity into meaningful words and sentences to support natural, independent communication. Waveform above is an illustrative visualization only.</i>
 </p>
 
 <!-- OTHER PROJECTS (2x2 Balanced Grid — includes NotaryChain!) -->
@@ -112,7 +112,7 @@
 </p>
 
 <p align="center">
-  <sub><b>NotaryChain Live App:</b> <a href="https://client-phi-three-35.vercel.app">client-phi-three-35.vercel.app</a> &nbsp;•&nbsp; <a href="https://github.com/soumik7484-art/notary-chain">View NotaryChain Repo (★ 16)</a></sub>
+  <b>NotaryChain Live App:</b> <a href="https://client-phi-three-35.vercel.app">client-phi-three-35.vercel.app</a> &nbsp;•&nbsp; <a href="https://github.com/soumik7484-art/notary-chain">View NotaryChain Repo (★ 16)</a>
 </p>
 
 <!-- TECH STACK (Full-Width Animated Spider-Web Backdrop!) -->
@@ -160,7 +160,7 @@
 
 <div align="center">
   <a href="https://readme-typing-svg.herokuapp.com">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Roboto&size=19&duration=4200&pause=1800&color=FF2E3A&center=true&vCenter=true&width=860&lines=The+best+way+to+predict+the+future+is+to+invent+it.+%E2%80%94+Alan+Kay;Programs+must+be+written+for+people+to+read,+and+only+incidentally+for+machines+to+execute.+%E2%80%94+Harold+Abelson;Talk+is+cheap.+Show+me+the+code.+%E2%80%94+Linus+Torvalds;Simplicity+is+the+soul+of+efficiency.+%E2%80%94+Austin+Freeman;Code+is+like+humor.+When+you+have+to+explain+it,+it's+bad.+%E2%80%94+Cory+House" alt="Animated Developer Quotes" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Roboto&weight=600&size=22&duration=4200&pause=1800&color=FF2E3A&center=true&vCenter=true&width=960&height=58&lines=The+best+way+to+predict+the+future+is+to+invent+it.+%E2%80%94+Alan+Kay;Programs+must+be+written+for+people+to+read,+and+only+incidentally+for+machines+to+execute.+%E2%80%94+Harold+Abelson;Talk+is+cheap.+Show+me+the+code.+%E2%80%94+Linus+Torvalds;Simplicity+is+the+soul+of+efficiency.+%E2%80%94+Austin+Freeman;Code+is+like+humor.+When+you+have+to+explain+it,+it%27s+bad.+%E2%80%94+Cory+House" alt="Animated Developer Quotes" />
   </a>
 </div>
 
