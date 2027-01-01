@@ -1,17 +1,16 @@
 <div align="center">
 
-<!-- ANIMATED TOP WAVE + HANGING SPIDER-MAN -->
+<!-- ANIMATED TOP WAVE + TRANSPARENT-SKY NYC HANGING SPIDER-MAN -->
 <p align="center">
   <img width="100%" src="assets/spider-wave-top.gif" alt="Soumik Chatterjee — Spider-Man: The Digital Web" /><br/>
-  <img width="330" src="assets/spider-man-hanging.gif" alt="Spider-Man Hanging Upside Down on Web" />
+  <img width="100%" src="assets/spider-man-nyc-cutout.gif" alt="Spider-Man Hanging Upside Down Over New York City Buildings" />
 </p>
-
-<!-- ANIMATED SPIDER EMBLEM + IDENTITY -->
-<img width="128" src="assets/spider-logo.gif" alt="Animated Cyber Spider Emblem" />
 
 # Soumik Chatterjee
 
 ### AI Developer &nbsp;|&nbsp; Full Stack Developer &nbsp;|&nbsp; B.Tech AIML Student
+
+<img width="96" src="assets/spider-logo.gif" alt="Animated Cyber Spider Emblem" />
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=640&lines=Artificial+Intelligence+Enthusiast;Building+Better+Solutions+with+AI;Exploring+Deep+Learning;Full+Stack+Developer;Healthcare+AI+Innovator;Building+BoneTalk+to+Empower+Communication" alt="Animated Typing Intro" />
@@ -42,18 +41,15 @@
 </p>
 
 <!-- SPIDEY TRACKER RADAR — KOLKATA -->
-<h2 align="center">SPIDEY TRACKER — KOLKATA</h2>
-
 <p align="center">
+  <img width="100%" src="assets/hdr-radar.gif" alt="Spidey Tracker — Kolkata" /><br/>
   <img width="100%" src="assets/spidey-tracker-kolkata.gif" alt="Animated Spidey Tracker Radar Map of Kolkata, West Bengal (Hooghly River, Howrah Bridge, Salt Lake, New Town)" />
 </p>
 
-<p align="center">
-  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
-</p>
-
 <!-- CONNECT WITH ME -->
-<h2 align="center">CONNECT WITH ME</h2>
+<p align="center">
+  <img width="100%" src="assets/hdr-connect.gif" alt="Connect With Me" />
+</p>
 
 <p align="center">
   <a href="https://github.com/soumik7484-art">
@@ -93,52 +89,42 @@
   <sub><i>BoneTalk converts EMG muscle activity into meaningful words and sentences to support natural, independent communication. Waveform above is an illustrative visualization only.</i></sub>
 </p>
 
-<!-- OTHER PROJECTS -->
-<h2 align="center">OTHER PROJECTS</h2>
-
+<!-- OTHER PROJECTS (2x2 Balanced Grid — includes NotaryChain!) -->
 <p align="center">
-  <img width="31%" src="assets/card-mediai.gif" alt="MediAI — AI-powered healthcare assistant with prescription OCR, medical report analysis and chatbot" />
-  &nbsp;
-  <img width="31%" src="assets/card-prescription.gif" alt="Prescription Reader — Extracts medicine names and dosage from handwritten prescriptions" />
-  &nbsp;
-  <img width="31%" src="assets/card-report.gif" alt="Medical Report Analyzer — Summarizes medical reports into understandable insights" />
+  <img width="100%" src="assets/hdr-projects.gif" alt="Other Projects" />
 </p>
 
 <p align="center">
-  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
+  <a href="https://github.com/soumik7484-art/final-prototype-mediai-">
+    <img width="46%" src="assets/card-mediai.gif" alt="MediAI — AI-powered healthcare assistant with prescription OCR, medical report analysis and chatbot" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/soumik7484-art/prescription-reader">
+    <img width="46%" src="assets/card-prescription.gif" alt="Prescription Reader — Extracts medicine names and dosage from handwritten prescriptions" />
+  </a><br/>
+  <a href="https://github.com/soumik7484-art/x-ray-report-scanner">
+    <img width="46%" src="assets/card-report.gif" alt="Medical Report Analyzer — Summarizes medical reports into understandable insights" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/soumik7484-art/notary-chain">
+    <img width="46%" src="assets/card-notarychain.gif" alt="NotaryChain — Blockchain digital notarization & document verification platform with AI fraud detection (16 stars)" />
+  </a>
 </p>
 
-<!-- TECH STACK -->
-<h2 align="center">TECH STACK</h2>
-
-<div align="center">
-
-#### Programming Languages
-<img src="https://skillicons.dev/icons?i=python,c,javascript&theme=dark" alt="Python, C, JavaScript" />
-
-#### Frontend Development
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" alt="HTML, CSS, React, Tailwind" />
-
-#### Backend Development
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark" alt="Node.js, Express, Flask" />
-
-#### Database
-<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB, MySQL" />
-
-#### AI / Machine Learning
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark" alt="TensorFlow, OpenCV" />
-
-#### Tools & Platforms
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code, Figma" />
-
-</div>
-
 <p align="center">
-  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
+  <sub><b>NotaryChain Live App:</b> <a href="https://client-phi-three-35.vercel.app">client-phi-three-35.vercel.app</a> &nbsp;•&nbsp; <a href="https://github.com/soumik7484-art/notary-chain">View NotaryChain Repo (★ 16)</a></sub>
+</p>
+
+<!-- TECH STACK (Full-Width Animated Spider-Web Backdrop!) -->
+<p align="center">
+  <img width="100%" src="assets/hdr-tech.gif" alt="Tech Stack" /><br/>
+  <img width="100%" src="assets/tech-stack-web.svg" alt="Tech Stack — Python, C, JavaScript, HTML, CSS, React, Tailwind, Node.js, Express, Flask, MongoDB, MySQL, TensorFlow, OpenCV, Git, GitHub, VS Code, Figma" />
 </p>
 
 <!-- GITHUB STATISTICS -->
-<h2 align="center">GITHUB STATISTICS</h2>
+<p align="center">
+  <img width="100%" src="assets/hdr-stats.gif" alt="GitHub Statistics" />
+</p>
 
 <div align="center">
 
@@ -154,12 +140,10 @@
 
 </div>
 
-<p align="center">
-  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
-</p>
-
 <!-- CONTRIBUTION GRAPH & 3D GRAPH -->
-<h2 align="center">CONTRIBUTION MATRIX</h2>
+<p align="center">
+  <img width="100%" src="assets/hdr-matrix.gif" alt="Contribution Matrix" />
+</p>
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph-two.vercel.app/graph?username=soumik7484-art&bg_color=0a0d14&color=e6edf3&line=e62429&point=00a8ff&area=true&area_color=00a8ff&hide_border=false&border_color=e62429" alt="Contribution Graph" />
@@ -169,12 +153,10 @@
   <img width="100%" src="profile-3d-contrib/profile-night-view.svg" alt="Soumik's 3D Contribution Graph" />
 </p>
 
-<p align="center">
-  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
-</p>
-
 <!-- ANIMATED DEV QUOTE -->
-<h2 align="center">DEV TRANSMISSION</h2>
+<p align="center">
+  <img width="100%" src="assets/hdr-quotes.gif" alt="Dev Transmission" />
+</p>
 
 <div align="center">
   <a href="https://readme-typing-svg.herokuapp.com">
@@ -182,12 +164,10 @@
   </a>
 </div>
 
+<!-- SPIDER-MAN CONTRIBUTION SNAKE -->
 <p align="center">
-  <img width="100%" src="assets/web-background.gif" alt="Animated Web Divider" />
+  <img width="100%" src="assets/hdr-snake.gif" alt="Contribution Grid Snake" />
 </p>
-
-<!-- SPIDER-MAN CONTRIBUTION SNAKE (Phase 2 updates snake.yml palette to red/blue!) -->
-<h2 align="center">CONTRIBUTION GRID SNAKE</h2>
 
 <p align="center">
   <picture>
