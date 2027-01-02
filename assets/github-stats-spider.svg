@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Soumik Chatterjee's GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 34, Total Commits (1y): 539, Total PRs: 11, Total Issues: 2, Contributed to (last year): 4</desc>
+        <desc id="descId">Total Stars Earned: 34, Total Commits (1y): 544, Total PRs: 11, Total Issues: 2, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 159.78641090017456;
+        stroke-dashoffset: 159.65701617484515;
       }
     }
   
@@ -152,7 +152,6 @@
             </linearGradient>
           </defs>
           <g fill="none" stroke="url(#spideySplit)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
-            <!-- 4 upper/lower angular sweeping leg pairs -->
             <path d="M44 41 L31 28 L35 10" />
             <path d="M56 41 L69 28 L65 10" />
             <path d="M42 46 L21 36 L14 18" />
@@ -162,12 +161,9 @@
             <path d="M44 58 L32 72 L36 91" />
             <path d="M56 58 L68 72 L64 91" />
           </g>
-          <!-- Mandibles -->
           <path d="M46 37 L44 30 L48 34 M54 37 L56 30 L52 34" fill="none" stroke="url(#spideySplit)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-          <!-- Segmented angular thorax & abdomen -->
           <polygon points="50,35 58,44 50,53 42,44" fill="url(#spideySplit)" />
           <polygon points="50,54 60,64 50,82 40,64" fill="url(#spideySplit)" />
-          <!-- Subtle obsidian inner facet crease for metallic 3D depth -->
           <polygon points="50,38 50,51 44,44" fill="#0a0d14" fill-opacity="0.28" />
           <polygon points="50,56 50,79 42,64" fill="#0a0d14" fill-opacity="0.28" />
         </svg>
@@ -203,7 +199,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >539</text>
+      >544</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
